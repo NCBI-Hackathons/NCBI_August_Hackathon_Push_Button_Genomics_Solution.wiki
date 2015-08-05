@@ -24,7 +24,10 @@ vcflib  (https://github.com/ekg/vcflib)
 	
 3) Variant Annotation: Annotates .vcf file produced from the variant calling module  
 SnpEff 4.1g (http://snpeff.sourceforge.net/index.html)
-* -c config  
+* [-c config?]
+* parameter 1
+* parameter 2
+* parameter 3
 
 SnpSift (http://snpeff.sourceforge.net/index.html)
 * `annotate -dbsnp -clinvar`
