@@ -7,8 +7,8 @@ Reference Genome: GRCh38.p2, accession number:GCF_000001405.28
 Note: Pipeline assumes FASTQ files have been QC'd  
 
 1) Alignment: Maps PE-FASTQ files to the reference genome  
-BWA 0.7.12 (http://bio-bwa.sourceforge.net/)
-* Default parameters for paired ends reads as suggested in BWA documentation
+BWA 0.7.12 (http://bio-bwa.sourceforge.net/) 
+* Default parameters for paired-end reads as suggested in BWA documentation
 * `bwa mem`
 	
 2) Variant Calling: Calls variants in BAM file from alignment module  
