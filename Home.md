@@ -32,8 +32,8 @@ SnpEff 4.1g (http://snpeff.sourceforge.net/index.html)
 SnpSift (http://snpeff.sourceforge.net/index.html)
 * `annotate -dbsnp -clinvar`
 
-4) Reference Liftover: Bring coordinates from annotated .vcf file one reference build to another  
-NCBI remap (http://www.ncbi.nlm.nih.gov/genome/tools/remap/docs/api)  
+4) Reference Liftover: Remap variant coordinates in the annotated .vcf file from one reference build to another  
+NCBI remap [API accessed August 5 2015] (http://www.ncbi.nlm.nih.gov/genome/tools/remap/docs/api)  
 * Converts GRCh37.5 (accession number:GCF_000001405.17) to GRCh38.p2 (number:GCF_000001405.28)
 * `remap_api.pl --mode asm-asm --from GCF_000001405.17 --dest GCF_000001405.28 --annotation {name}.vcf --in_format vcf --out_format vcf --annot_out {name}.GRCh38.vcf`
 
