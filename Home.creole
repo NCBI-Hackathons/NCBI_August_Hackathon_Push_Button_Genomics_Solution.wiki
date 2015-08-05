@@ -20,7 +20,7 @@ Note: Pipeline assumes FASTQ files have been QC'd
 	
 	vcflib  (https://github.com/ekg/vcflib)
 		-vcffilter
-		-Default parameters except -f "QUAL >30"
+		-Default parameters except `-f "QUAL >30"`
 	
 3) Variant Annotation: Annotates .vcf file produced from the variant calling module
 	SnpEff (http://snpeff.sourceforge.net/index.html)
