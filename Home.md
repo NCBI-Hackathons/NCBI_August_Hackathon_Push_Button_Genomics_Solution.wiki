@@ -23,11 +23,14 @@ vcflib  (https://github.com/ekg/vcflib)
 * Default parameters except `-f "QUAL >30"`
 	
 3) Variant Annotation: Annotates .vcf file produced from the variant calling module  
-	SnpEff (http://snpeff.sourceforge.net/index.html)  
-		-parameters??
+SnpEff 4.1g (http://snpeff.sourceforge.net/index.html)
+* -c config  
+
+SnpSift (http://snpeff.sourceforge.net/index.html)
+* `annotate -dbsnp -clinvar`
 
 4) Reference Liftover: Bring coordinates from annotated .vcf file one reference build to another  
-	NCBI's remap_API.pl (http://www.ncbi.nlm.nih.gov/genome/tools/remap/docs/api)  
-		-Converts GRCh37.5 to GRCh38.p2
+* NCBI's remap_API.pl (http://www.ncbi.nlm.nih.gov/genome/tools/remap/docs/api)  
+Converts GRCh37.5 to GRCh38.p2
 
 5) Gene Parser
