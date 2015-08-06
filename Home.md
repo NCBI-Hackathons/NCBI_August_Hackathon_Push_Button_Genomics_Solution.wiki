@@ -27,10 +27,7 @@ vcflib  (https://github.com/ekg/vcflib)
 	
 3) Variant Annotation: Annotates .vcf file produced from the variant calling module  
 SnpEff 4.1g (http://snpeff.sourceforge.net/index.html)
-* [-c config?]
-* parameter 1
-* parameter 2
-* parameter 3
+* [parameters to be added]
 
 SnpSift (http://snpeff.sourceforge.net/index.html)
 * `annotate -dbsnp -clinvar`
@@ -41,6 +38,4 @@ NCBI remap [API accessed August 5 2015] (http://www.ncbi.nlm.nih.gov/genome/tool
 * `remap_api.pl --mode asm-asm --from GCF_000001405.17 --dest GCF_000001405.28 --annotation {name}.vcf --in_format vcf --out_format vcf --annot_out {name}.GRCh38.vcf`
 
 5) Gene Parser
-* 
-* 
-* 
+* [code to be added]
