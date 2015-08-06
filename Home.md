@@ -1,3 +1,6 @@
+#Authors
+Carlos Borroto, Octavio Juares-Espinosa, Segun Jung, Vincent Laufer, Hua Ling, Christopher Owen, Nicolas Vince, Erin Wagner, Eric Weitz, and Martine Zilversmit
+
 # Summary
 The central purpose of Phenotypic Impact Estimator for Genomic Variants (PIE-GV) tool is to use molecular predictions combined with published validated functional information to identify likely variants from mapping Next-Generation Sequencing (NGS) data.   This program integrates standard and novel tools for NGS sequence mapping and annotation and allows for the analysis of FASTQ, BAM, VCF and SRA accessions as input formats.
 
